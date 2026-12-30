@@ -1,10 +1,12 @@
-# Luma Keys 0.10 · Android
+# Luma Keys 0.11 · Android
 
 **[Tải Luma.apk](https://github.com/taudomite/Luma-Keys/raw/refs/heads/main/Luma.apk)** · Android 8.0 trở lên
 
 Cài đè nếu đã dùng bản trước. Không gỡ bản cũ khi Android báo lỗi chữ ký vì có thể mất dữ liệu. Mở Luma Keys và chọn **Kích hoạt** để bật bàn phím.
 
-Bản 0.10 sửa lỗi Android 17 chặn mở trình cài đặt. Nếu bấm cập nhật trên bản cũ mà không thấy hộp thoại xác nhận, hãy tải APK ở trên và **cài đè để giữ cấu hình**.
+Vào **Kiểu phím → Màu phím → Gradient** để chọn một trong 16 mẫu chuyển sắc. Bạn có thể phối hai hoặc ba màu, đổi hướng, đảo thứ tự màu và chỉnh riêng màu đế. Khi đổi bề mặt phím, Luma giữ nguyên bản phối.
+
+Nếu bấm cập nhật trên bản cũ mà không thấy hộp thoại xác nhận, hãy tải APK ở trên và **cài đè để giữ cấu hình**.
 
 Khi cập nhật trong ứng dụng, bạn có thể theo dõi dung lượng đã tải, trạng thái xác minh và yêu cầu xác nhận của Android. Nếu mất mạng hoặc hủy cài đặt, chọn **Thử lại**.
 
@@ -29,6 +31,6 @@ Mở **Cách gõ → Kiểm tra cập nhật**. Nếu bật **Cập nhật tự 
 
 ## Kiểm tra bản tải
 
-- SHA-256 của APK là `077CCF9C0202319EE5739528254E6CE0E287E7CBF2E9A21930B8BDEF2AA4D63C`.
+- SHA-256 của APK là `6B133C20A1F74C77CC9333B6F687DDAF0E0CF2BB23BD5CC65D9C563D6C8B0A68`.
 - [Chứng thư công khai](./luma.cer) dùng từ Android 9 có SHA-256 `DA071C9531BB1169E7018FC067D57CDBE5039A2A40B53E2FA713FE21D207CE80`. Android 8 dùng chữ ký cũ để tương thích bản 0.6.
 - [Thông tin phiên bản](./update.json) · [Các phiên bản](https://github.com/taudomite/Luma-Keys/tags)
