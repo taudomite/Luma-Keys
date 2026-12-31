@@ -1,8 +1,10 @@
-# Luma Keys 0.12 · Android
+# Luma Keys 0.13 · Android
 
 **[Tải Luma.apk](https://github.com/taudomite/Luma-Keys/raw/refs/heads/main/Luma.apk)** · Android 8.0 trở lên
 
 Cài đè nếu đã dùng bản trước. Không gỡ bản cũ khi Android báo lỗi chữ ký vì có thể mất dữ liệu. Mở Luma Keys và chọn **Kích hoạt** để bật bàn phím.
+
+Bản 0.13 giữ nguyên các từ như **follow**, **followers** và **customer** khi gõ xen kẽ tiếng Việt và tiếng Anh. Bật **Cách gõ → Gõ Việt và Anh** để sử dụng trong chế độ VI. Với những từ có hai cách hiểu như **been** và **bên**, bạn có thể chọn cách viết còn lại trên thanh gợi ý trước khi nhấn phím cách.
 
 Bản 0.12 sửa lỗi hụt chữ khi chạm sát mép phím và nhảy dấu khi giữ phím. Bản xem trước cập nhật đồng bộ hơn khi kéo thanh chỉnh và hiển thị đủ hàng phím cách trên màn hình ngang có cỡ chữ lớn.
 
@@ -33,6 +35,6 @@ Mở **Cách gõ → Kiểm tra cập nhật**. Nếu bật **Cập nhật tự 
 
 ## Kiểm tra bản tải
 
-- SHA-256 của APK là `2B67E2F31CE1261C0FD4C582299B91A940EE9A4E8432E9D65A1885F7E2F380FC`.
+- SHA-256 của APK là `274993092A80B5886F3746490360FED3280DFD1826CDAABD6595837AA8557EE7`.
 - [Chứng thư công khai](./luma.cer) dùng từ Android 9 có SHA-256 `DA071C9531BB1169E7018FC067D57CDBE5039A2A40B53E2FA713FE21D207CE80`. Android 8 dùng chữ ký cũ để tương thích bản 0.6.
 - [Thông tin phiên bản](./update.json) · [Các phiên bản](https://github.com/taudomite/Luma-Keys/tags)
