@@ -1,8 +1,17 @@
-# Luma Keys 0.13 · Android
+# Luma Keys 0.16 · Android
 
 **[Tải Luma.apk](https://github.com/taudomite/Luma-Keys/raw/refs/heads/main/Luma.apk)** · Android 8.0 trở lên
 
 Cài đè nếu đã dùng bản trước. Không gỡ bản cũ khi Android báo lỗi chữ ký vì có thể mất dữ liệu. Mở Luma Keys và chọn **Kích hoạt** để bật bàn phím.
+
+## Điểm mới trong bản 0.16
+
+- Chọn một trong **20 ảnh nền** tại **Giao diện → Ảnh nền bàn phím**. Bộ sưu tập có 12 tranh mới và không còn ảnh người thật.
+- Thử 8 mẫu mới ở **Kiểu phím → Bề mặt phím → Anime**. Có tổng cộng 39 kiểu phím và 32 bảng màu.
+- Chạm micro để đọc tiếng Việt hoặc tiếng Anh, xem lại rồi bấm **Chèn**. Máy cần có trình nhận dạng giọng nói tương thích.
+- Đồng bộ kích thước phím chữ, số và ký hiệu. Cải thiện xử lý khi gõ nhanh và chạm nhiều phím liên tiếp.
+
+## Các bản trước
 
 Bản 0.13 giữ nguyên các từ như **follow**, **followers** và **customer** khi gõ xen kẽ tiếng Việt và tiếng Anh. Bật **Cách gõ → Gõ Việt và Anh** để sử dụng trong chế độ VI. Với những từ có hai cách hiểu như **been** và **bên**, bạn có thể chọn cách viết còn lại trên thanh gợi ý trước khi nhấn phím cách.
 
