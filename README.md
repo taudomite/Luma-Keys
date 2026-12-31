@@ -1,8 +1,15 @@
-# Luma Keys 0.19 · Android
+# Luma Keys 0.20 · Android
 
 **[Tải Luma.apk](https://github.com/taudomite/Luma-Keys/raw/refs/heads/main/Luma.apk)** · Android 8.0 trở lên
 
 Cài đè nếu đã dùng bản trước. Không gỡ bản cũ khi Android báo lỗi chữ ký vì có thể mất dữ liệu. Mở Luma Keys và chọn **Kích hoạt** để bật bàn phím.
+
+## Điểm mới trong bản 0.20
+
+- Sửa lỗi mất dấu Telex khi xóa khoảng trắng, xóa nhiều từ rồi gõ tiếp hoặc sửa giữa câu. Hỗ trợ cả văn bản dán có dấu Unicode tách rời.
+- Giữ nguyên phần còn lại của từ tiếng Anh khi xóa. Ví dụ, xóa chữ cuối của **test** sẽ còn **tes**.
+- Xử lý phím xóa và phím thay thế theo thứ tự chạm khi gõ nhanh bằng hai ngón.
+- Tránh thêm khoảng trắng thừa khi chọn gợi ý trước dấu câu, trước khoảng trắng có sẵn hoặc khi nhấn cách ngay sau gợi ý.
 
 ## Điểm mới trong bản 0.19
 
@@ -65,6 +72,6 @@ Mở **Cách gõ → Kiểm tra cập nhật**. Nếu bật **Cập nhật tự 
 
 ## Kiểm tra bản tải
 
-- SHA-256 của APK là `AA7695BB2852E067ED58991A78EFA022061BD43D2147FD0B3AEA032DF237051C`.
+- SHA-256 của APK là `03EAE7A9243A4409D22B0DC4520AFD58B531456BB2602572209C920B7E4DF44E`.
 - [Chứng thư công khai](./luma.cer) dùng từ Android 9 có SHA-256 `DA071C9531BB1169E7018FC067D57CDBE5039A2A40B53E2FA713FE21D207CE80`. Android 8 dùng chữ ký cũ để tương thích bản 0.6.
 - [Thông tin phiên bản](./update.json) · [Các phiên bản](https://github.com/taudomite/Luma-Keys/tags)
