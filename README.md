@@ -1,10 +1,15 @@
-# Luma Keys 0.16 · Android
+# Luma Keys 0.17 · Android
 
 **[Tải Luma.apk](https://github.com/taudomite/Luma-Keys/raw/refs/heads/main/Luma.apk)** · Android 8.0 trở lên
 
 Cài đè nếu đã dùng bản trước. Không gỡ bản cũ khi Android báo lỗi chữ ký vì có thể mất dữ liệu. Mở Luma Keys và chọn **Kích hoạt** để bật bàn phím.
 
-## Điểm mới trong bản 0.16
+## Điểm mới trong bản 0.17
+
+- Vuốt ngang để đọc lại câu dài trước khi chèn văn bản từ giọng nói. Nút **Chèn** và nút **×** có vị trí cố định, dễ phân biệt trên giao diện sáng và tối.
+- Căn lại thanh tìm kiếm, dán, hoàn tác và gợi ý. Tăng khoảng trống cho nhãn tin nhanh, bảng tạm và tiện ích trên màn hình hẹp.
+
+## Phiên bản 0.16
 
 - Chọn một trong **20 ảnh nền** tại **Giao diện → Ảnh nền bàn phím**. Bộ sưu tập có 12 tranh mới và không còn ảnh người thật.
 - Thử 8 mẫu mới ở **Kiểu phím → Bề mặt phím → Anime**. Có tổng cộng 39 kiểu phím và 32 bảng màu.
