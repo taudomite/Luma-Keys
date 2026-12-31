@@ -1,8 +1,15 @@
-# Luma Keys 0.22 · Android
+# Luma Keys 0.23 · Android
 
 **[Tải Luma.apk](https://github.com/taudomite/Luma-Keys/raw/refs/heads/main/Luma.apk)** · Android 8.0 trở lên
 
 Cài đè nếu đã dùng bản trước. Không gỡ bản cũ khi Android báo lỗi chữ ký vì có thể mất dữ liệu. Mở Luma Keys và chọn **Kích hoạt** để bật bàn phím.
+
+## Điểm mới trong bản 0.23
+
+- Gõ tắt `w` thay cho `ư` trong Telex. Cả `swcs` và `swsc` đều cho **sức**. Gõ `chwa` cho **chưa**, `ngwowif` cho **người**.
+- Giữ phím nguyên âm rồi trượt để chọn chữ có dấu, kể cả chữ hoa. Ví dụ, giữ **u** để chọn **ứ**.
+- Giữ chữ **đ** trong các từ viết tắt như **đc**, **đt**, **đk**. Mức tự sửa **Mạnh** vẫn có thể mở rộng từ viết tắt khi nhấn cách.
+- Cải thiện cách chọn từ theo ngữ cảnh song ngữ. Khi hai cách đọc trùng phím, xem thêm phương án trên thanh gợi ý hoặc gõ đầy đủ, chẳng hạn `uwas` để viết **ứa**.
 
 ## Điểm mới trong bản 0.22
 
@@ -85,6 +92,6 @@ Mở **Cách gõ → Kiểm tra cập nhật**. Nếu bật **Cập nhật tự 
 
 ## Kiểm tra bản tải
 
-- SHA-256 của APK là `5337F5860A3C8605C9CF0A731A553B182A5B759A70B0486928916995105BF7B5`.
+- SHA-256 của APK là `617E465B5CA1BD1AC9F5CD0BB2B8454F2ABB3D56451814E13BFDA1F1111A3C10`.
 - [Chứng thư công khai](./luma.cer) dùng từ Android 9 có SHA-256 `DA071C9531BB1169E7018FC067D57CDBE5039A2A40B53E2FA713FE21D207CE80`. Android 8 dùng chữ ký cũ để tương thích bản 0.6.
 - [Thông tin phiên bản](./update.json) · [Các phiên bản](https://github.com/taudomite/Luma-Keys/tags)
