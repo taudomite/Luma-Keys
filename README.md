@@ -1,8 +1,15 @@
-# Luma Keys 0.20 · Android
+# Luma Keys 0.21 · Android
 
 **[Tải Luma.apk](https://github.com/taudomite/Luma-Keys/raw/refs/heads/main/Luma.apk)** · Android 8.0 trở lên
 
 Cài đè nếu đã dùng bản trước. Không gỡ bản cũ khi Android báo lỗi chữ ký vì có thể mất dữ liệu. Mở Luma Keys và chọn **Kích hoạt** để bật bàn phím.
+
+## Điểm mới trong bản 0.21
+
+- Gõ `max nguoonf` được **mã nguồn**. Chế độ song ngữ vẫn giữ **Pro Max**, **set max** và **MAX**. Bạn có thể chọn cách viết còn lại trên thanh gợi ý.
+- Gõ `nuawx` được **nữa**, `vuawf` được **vừa**. Khi kéo dài chữ **mãi**, dấu ngã vẫn nằm trên chữ **a**.
+- Khi bật tự sửa, nhấn cách sau **nuẵ** hoặc **vuằ** để sửa thành **nữa** hoặc **vừa**. Nhấn xóa ngay để hoàn tác.
+- Giữ nguyên **push** khi gõ song ngữ và chuyển `pussh` thành **push**.
 
 ## Điểm mới trong bản 0.20
 
@@ -72,6 +79,6 @@ Mở **Cách gõ → Kiểm tra cập nhật**. Nếu bật **Cập nhật tự 
 
 ## Kiểm tra bản tải
 
-- SHA-256 của APK là `03EAE7A9243A4409D22B0DC4520AFD58B531456BB2602572209C920B7E4DF44E`.
+- SHA-256 của APK là `7203E68149B71A2E2D9A35342BBB3DDFA0BB5778573427091EA9341CED529CD6`.
 - [Chứng thư công khai](./luma.cer) dùng từ Android 9 có SHA-256 `DA071C9531BB1169E7018FC067D57CDBE5039A2A40B53E2FA713FE21D207CE80`. Android 8 dùng chữ ký cũ để tương thích bản 0.6.
 - [Thông tin phiên bản](./update.json) · [Các phiên bản](https://github.com/taudomite/Luma-Keys/tags)
