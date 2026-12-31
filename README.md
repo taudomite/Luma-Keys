@@ -1,8 +1,14 @@
-# Luma Keys 0.21 · Android
+# Luma Keys 0.22 · Android
 
 **[Tải Luma.apk](https://github.com/taudomite/Luma-Keys/raw/refs/heads/main/Luma.apk)** · Android 8.0 trở lên
 
 Cài đè nếu đã dùng bản trước. Không gỡ bản cũ khi Android báo lỗi chữ ký vì có thể mất dữ liệu. Mở Luma Keys và chọn **Kích hoạt** để bật bàn phím.
+
+## Điểm mới trong bản 0.22
+
+- Gõ `his his` ở đầu câu để viết **hí hí**. Trong cụm tiếng Anh như **this is his**, bàn phím giữ nguyên **his**.
+- Hỗ trợ cách viết thân mật với chữ **z** ở đầu từ. Gõ `zaj` được **zạ**, gõ `zis` được **zí**.
+- Khi gõ **Messenger**, nhấn **s** lần đầu sau **me** để được **mé**, lần hai để được **mes**. Gõ tiếp `enger` để hoàn thành **messenger**. Nếu nhấn **s** lần ba trước khi gõ tiếp, kết quả cuối vẫn là **messenger**.
 
 ## Điểm mới trong bản 0.21
 
@@ -79,6 +85,6 @@ Mở **Cách gõ → Kiểm tra cập nhật**. Nếu bật **Cập nhật tự 
 
 ## Kiểm tra bản tải
 
-- SHA-256 của APK là `7203E68149B71A2E2D9A35342BBB3DDFA0BB5778573427091EA9341CED529CD6`.
+- SHA-256 của APK là `5337F5860A3C8605C9CF0A731A553B182A5B759A70B0486928916995105BF7B5`.
 - [Chứng thư công khai](./luma.cer) dùng từ Android 9 có SHA-256 `DA071C9531BB1169E7018FC067D57CDBE5039A2A40B53E2FA713FE21D207CE80`. Android 8 dùng chữ ký cũ để tương thích bản 0.6.
 - [Thông tin phiên bản](./update.json) · [Các phiên bản](https://github.com/taudomite/Luma-Keys/tags)
