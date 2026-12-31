@@ -1,8 +1,15 @@
-# Luma Keys 0.23 · Android
+# Luma Keys 0.24 · Android
 
 **[Tải Luma.apk](https://github.com/taudomite/Luma-Keys/raw/refs/heads/main/Luma.apk)** · Android 8.0 trở lên
 
 Cài đè nếu đã dùng bản trước. Không gỡ bản cũ khi Android báo lỗi chữ ký vì có thể mất dữ liệu. Mở Luma Keys và chọn **Kích hoạt** để bật bàn phím.
+
+## Điểm mới trong bản 0.24 · Telex Plus
+
+- Bật **Cách gõ → Ưu tiên Telex** để giữ chữ vừa gõ khi nhấn cách. Chọn **Dấu trên nguyên âm sau** nếu muốn viết hoà, khoẻ, thuỷ.
+- Mở **Thử từng phím Telex** để xem kết quả sau từng phím. Nhấn giữ gợi ý trên bàn phím để dùng chữ gốc một lần hoặc luôn giữ nguyên.
+- Cải thiện gợi ý Việt–Anh theo ngữ cảnh. Có thể chỉ học cặp từ đã chọn và xóa từng cặp trong từ điển cá nhân.
+- Xem trước khi thêm dấu cho văn bản đã chọn và hoàn tác ngay trên bàn phím.
 
 ## Điểm mới trong bản 0.23
 
@@ -92,6 +99,6 @@ Mở **Cách gõ → Kiểm tra cập nhật**. Nếu bật **Cập nhật tự 
 
 ## Kiểm tra bản tải
 
-- SHA-256 của APK là `617E465B5CA1BD1AC9F5CD0BB2B8454F2ABB3D56451814E13BFDA1F1111A3C10`.
+- SHA-256 của APK là `7517BA63A194F774DBF315D49B5615607EEEABDE9BB9BF8598ED8A74B720CCBA`.
 - [Chứng thư công khai](./luma.cer) dùng từ Android 9 có SHA-256 `DA071C9531BB1169E7018FC067D57CDBE5039A2A40B53E2FA713FE21D207CE80`. Android 8 dùng chữ ký cũ để tương thích bản 0.6.
 - [Thông tin phiên bản](./update.json) · [Các phiên bản](https://github.com/taudomite/Luma-Keys/tags)
