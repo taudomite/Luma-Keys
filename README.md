@@ -1,8 +1,15 @@
-# Luma Keys 0.25 · Android
+# Luma Keys 0.26 · Android
 
 **[Tải Luma.apk](https://github.com/taudomite/Luma-Keys/raw/refs/heads/main/Luma.apk)** · Android 8.0 trở lên
 
 Cài đè nếu đã dùng bản trước. Không gỡ bản cũ khi Android báo lỗi chữ ký vì có thể mất dữ liệu. Mở Luma Keys và chọn **Kích hoạt** để bật bàn phím.
+
+## Điểm mới trong bản 0.26 · Gõ và xóa tiếng Việt
+
+- Trong chế độ VI, gõ `as` để viết **á**, `ass` để viết **as**. Nhấn lặp phím dấu để lấy lại chữ gốc ngay cả khi đang gõ xen kẽ tiếng Anh. Chế độ EN giữ nguyên phím.
+- Xóa từng chữ đang hiển thị, chẳng hạn **dâu → dâ → d** và **sức → sứ → s**. Sau khi chọn gợi ý hoặc tự sửa, phím xóa bỏ khoảng trắng cuối nếu có.
+- Cải thiện cách gõ dấu sớm và muộn, gõ tiếp sau khi xóa và gợi ý Việt–Anh theo ngữ cảnh.
+- Nút bánh răng mặc định ẩn để tránh chạm nhầm. Mở **Tiện ích → Cài đặt** hoặc bật lại **Cách gõ → Nhập liệu → Hiện nút Cài đặt nhanh**.
 
 ## Điểm mới trong bản 0.25 · Bàn phím ngang
 
@@ -104,6 +111,6 @@ Mở **Cách gõ → Kiểm tra cập nhật**. Nếu bật **Cập nhật tự 
 
 ## Kiểm tra bản tải
 
-- SHA-256 của APK là `903C8A1E8AA826D213C3B96B81ECD49ED678F78E8FAFE2794B02907B876F8506`.
+- SHA-256 của APK là `D7DB5BA222D23BBC1AD1C9F02C1A9E72E2F03E766D24D7DAE2338F38ACDDB563`.
 - [Chứng thư công khai](./luma.cer) dùng từ Android 9 có SHA-256 `DA071C9531BB1169E7018FC067D57CDBE5039A2A40B53E2FA713FE21D207CE80`. Android 8 dùng chữ ký cũ để tương thích bản 0.6.
 - [Thông tin phiên bản](./update.json) · [Các phiên bản](https://github.com/taudomite/Luma-Keys/tags)
