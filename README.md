@@ -1,8 +1,14 @@
-# Luma Keys 0.33 · Android
+# Luma Keys 0.34 · Android
 
 **[Tải Luma.apk](https://github.com/taudomite/Luma-Keys/raw/refs/heads/main/Luma.apk)** · Android 8.0 trở lên
 
 Cài đè nếu đã dùng bản trước. Không gỡ bản cũ khi Android báo lỗi chữ ký vì có thể mất dữ liệu. Mở Luma Keys và chọn **Kích hoạt** để bật bàn phím.
+
+## Điểm mới trong bản 0.34 · Tách chữ ký cũ khỏi Nhãn dán và Bảng tạm
+
+- Luma tự nhận diện chữ ký PNG rộng 1.080 px do các bản 0.19–0.31 tạo và hiển thị trong **Tiện ích → Chữ ký tay → Đã lưu**. Tệp gốc được giữ nguyên.
+- Bảng tạm không còn hiển thị hàng ảnh ghim. Luma cũng bỏ qua đường dẫn ảnh chữ ký do bàn phím gửi nếu ứng dụng nhận đưa đường dẫn đó vào bảng tạm.
+- Lịch sử sao chép hiện có được giữ nguyên. Bạn có thể xóa riêng từng ảnh đã sao chép trước đây.
 
 ## Điểm mới trong bản 0.33 · Thêm ký tự tên game và sửa lỗi hở viền
 
@@ -152,6 +158,6 @@ Mở **Cách gõ → Kiểm tra cập nhật**. Nếu bật **Cập nhật tự 
 
 ## Kiểm tra bản tải
 
-- SHA-256 của APK là `70D7EE106A46927F38186594D10641686C96DD68ABDB1792E9DB2DABE691F43B`.
+- SHA-256 của APK là `AAE03BD3D35C5AC97AF313800217DCF8B79986CDF48CADAA38454ACC3E2FEFA8`.
 - [Chứng thư công khai](./luma.cer) dùng từ Android 9 có SHA-256 `DA071C9531BB1169E7018FC067D57CDBE5039A2A40B53E2FA713FE21D207CE80`. Android 8 dùng chữ ký cũ để tương thích bản 0.6.
 - [Thông tin phiên bản](./update.json) · [Các phiên bản](https://github.com/taudomite/Luma-Keys/tags)
