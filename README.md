@@ -1,8 +1,13 @@
-# Luma Keys 0.28 · Android
+# Luma Keys 0.29 · Android
 
 **[Tải Luma.apk](https://github.com/taudomite/Luma-Keys/raw/refs/heads/main/Luma.apk)** · Android 8.0 trở lên
 
 Cài đè nếu đã dùng bản trước. Không gỡ bản cũ khi Android báo lỗi chữ ký vì có thể mất dữ liệu. Mở Luma Keys và chọn **Kích hoạt** để bật bàn phím.
+
+## Điểm mới trong bản 0.29 · Chẩn đoán cập nhật
+
+- Mở **Cách gõ → Chẩn đoán cập nhật** để xem quyền cài đặt, nguồn cài của Luma Keys và Remote All (nếu có) cùng kết quả phiên cài gần nhất do Luma khởi tạo từ bản 0.29. Thông tin chỉ hiển thị trên máy.
+- Luma tiếp tục chờ nếu sau 90 giây Android vẫn báo phiên cài đang hoạt động. Android vẫn có thể yêu cầu xác nhận hoặc quét APK.
 
 ## Điểm mới trong bản 0.28 · Gõ song ngữ và cập nhật
 
@@ -123,6 +128,6 @@ Mở **Cách gõ → Kiểm tra cập nhật**. Nếu bật **Cập nhật tự 
 
 ## Kiểm tra bản tải
 
-- SHA-256 của APK là `218A24A804C96832DF9AFD7F3CE40AC0494DE88B2D79B2EA48523561D5F36694`.
+- SHA-256 của APK là `AE1D3AE4ACE2C21D15792FE0B10C2A7D8B20470DBBF0C99EAEA517C9B9EE8EA9`.
 - [Chứng thư công khai](./luma.cer) dùng từ Android 9 có SHA-256 `DA071C9531BB1169E7018FC067D57CDBE5039A2A40B53E2FA713FE21D207CE80`. Android 8 dùng chữ ký cũ để tương thích bản 0.6.
 - [Thông tin phiên bản](./update.json) · [Các phiên bản](https://github.com/taudomite/Luma-Keys/tags)
