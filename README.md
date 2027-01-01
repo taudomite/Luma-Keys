@@ -1,8 +1,14 @@
-# Luma Keys 0.29 · Android
+# Luma Keys 0.30 · Android
 
 **[Tải Luma.apk](https://github.com/taudomite/Luma-Keys/raw/refs/heads/main/Luma.apk)** · Android 8.0 trở lên
 
 Cài đè nếu đã dùng bản trước. Không gỡ bản cũ khi Android báo lỗi chữ ký vì có thể mất dữ liệu. Mở Luma Keys và chọn **Kích hoạt** để bật bàn phím.
+
+## Điểm mới trong bản 0.30 · Gõ tiếng Việt trong trình duyệt và ô tìm kiếm
+
+- Khi bật VI, bạn có thể gõ `bansh`, `banhs` hoặc `basnh` để nhập **bánh** trên thanh địa chỉ Chrome và trong Google Search.
+- Trong ô URL, Luma giữ nguyên chữ gõ ngay sau dấu `.`, `/` hoặc `@` khi đọc được ký tự trước con trỏ. Sau dấu cách, bạn có thể tiếp tục gõ Telex.
+- Ô email và mật khẩu vẫn giữ nguyên ký tự đã nhập.
 
 ## Điểm mới trong bản 0.29 · Chẩn đoán cập nhật
 
@@ -128,6 +134,6 @@ Mở **Cách gõ → Kiểm tra cập nhật**. Nếu bật **Cập nhật tự 
 
 ## Kiểm tra bản tải
 
-- SHA-256 của APK là `AE1D3AE4ACE2C21D15792FE0B10C2A7D8B20470DBBF0C99EAEA517C9B9EE8EA9`.
+- SHA-256 của APK là `3BD59996036AD89C9593580DE82621DCBA34D83CC5B9BD1A81DD20C538B58F99`.
 - [Chứng thư công khai](./luma.cer) dùng từ Android 9 có SHA-256 `DA071C9531BB1169E7018FC067D57CDBE5039A2A40B53E2FA713FE21D207CE80`. Android 8 dùng chữ ký cũ để tương thích bản 0.6.
 - [Thông tin phiên bản](./update.json) · [Các phiên bản](https://github.com/taudomite/Luma-Keys/tags)
