@@ -1,8 +1,14 @@
-# Luma Keys 0.32 · Android
+# Luma Keys 0.33 · Android
 
 **[Tải Luma.apk](https://github.com/taudomite/Luma-Keys/raw/refs/heads/main/Luma.apk)** · Android 8.0 trở lên
 
 Cài đè nếu đã dùng bản trước. Không gỡ bản cũ khi Android báo lỗi chữ ký vì có thể mất dữ liệu. Mở Luma Keys và chọn **Kích hoạt** để bật bàn phím.
+
+## Điểm mới trong bản 0.33 · Thêm ký tự tên game và sửa lỗi hở viền
+
+- **Tiện ích → Tên game → Ký tự** có 1.570 ký tự và cụm trang trí trong 42 nhóm. Nhấn tên nhóm để mở danh sách hoặc dùng hai mũi tên để chuyển nhóm.
+- Sửa lỗi lộ ảnh nền ở hai mép và dưới các bảng. Tiện ích, Emoji, Tin nhanh, Sửa và Bảng tạm giữ cùng chiều cao với bàn phím khi bật hoặc tắt hàng số.
+- Điều chỉnh lưới Tiện ích để hàng nút cuối hiển thị trọn vẹn ở chiều cao mặc định.
 
 ## Điểm mới trong bản 0.32 · Tên game và chữ ký tay
 
@@ -146,6 +152,6 @@ Mở **Cách gõ → Kiểm tra cập nhật**. Nếu bật **Cập nhật tự 
 
 ## Kiểm tra bản tải
 
-- SHA-256 của APK là `7C8FCE1950D30A3AA3242CE82C58F3298140CBF66675279B1487F5067E8C11AC`.
+- SHA-256 của APK là `70D7EE106A46927F38186594D10641686C96DD68ABDB1792E9DB2DABE691F43B`.
 - [Chứng thư công khai](./luma.cer) dùng từ Android 9 có SHA-256 `DA071C9531BB1169E7018FC067D57CDBE5039A2A40B53E2FA713FE21D207CE80`. Android 8 dùng chữ ký cũ để tương thích bản 0.6.
 - [Thông tin phiên bản](./update.json) · [Các phiên bản](https://github.com/taudomite/Luma-Keys/tags)
