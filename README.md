@@ -1,8 +1,19 @@
-# Luma Keys 0.34 · Android
+# Luma Keys 0.35 · Android
 
 **[Tải Luma.apk](https://github.com/taudomite/Luma-Keys/raw/refs/heads/main/Luma.apk)** · Android 8.0 trở lên
 
 Cài đè nếu đã dùng bản trước. Không gỡ bản cũ khi Android báo lỗi chữ ký vì có thể mất dữ liệu. Mở Luma Keys và chọn **Kích hoạt** để bật bàn phím.
+
+## Điểm mới trong bản 0.35 · Hiệu ứng, con giáp, âm nhạc và 35 ngôn ngữ
+
+- Sửa lỗi mất dấu cách khi gõ nhanh. Chạm nhanh vào phím cách luôn cho dấu cách, giữ hoặc kéo dài mới di chuyển con trỏ.
+- Sửa lỗi sai thứ tự khi xóa rồi gõ tiếp thật nhanh trong chế độ riêng tư và tiếng Anh. Phím xóa bỏ trọn emoji ghép.
+- Tab **Hiệu ứng** mới: đèn phím 19 kiểu, 12 con giáp vươn tay ấn phím và để lại dấu chân, thú cưng đi lại, nhãn dán và ảnh bay ra. Tất cả mặc định tắt và tự dừng ở ô mật khẩu.
+- Thêm 14 tiếng phím, 12 nhạc cụ và chế độ **Gõ thành bản nhạc** với 15 giai điệu.
+- **Tiện ích → Đàn piano** để chơi, học bài, ghi và nghe lại. Có bản toàn màn hình.
+- Đặt ảnh cho từng phím với 16 bộ mẫu hoặc ảnh của bạn, kèm công cụ tách nền chạy trên máy. Ảnh có nền phức tạp có thể cần tẩy thêm.
+- Thêm 10 bộ phối cho nữ, 10 bộ cho nam và 20 ảnh nền.
+- Thêm 35 ngôn ngữ, gồm Trung (giản thể), Nhật, Hàn và Thái. Giữ phím địa cầu để chọn.
 
 ## Điểm mới trong bản 0.34 · Tách chữ ký cũ khỏi Nhãn dán và Bảng tạm
 
@@ -158,6 +169,6 @@ Mở **Cách gõ → Kiểm tra cập nhật**. Nếu bật **Cập nhật tự 
 
 ## Kiểm tra bản tải
 
-- SHA-256 của APK là `AAE03BD3D35C5AC97AF313800217DCF8B79986CDF48CADAA38454ACC3E2FEFA8`.
+- SHA-256 của APK là `528392EF9ED09C4582276BCCCE7E04B822E362BA8E68ED1D1AA4108ED78ECD88`.
 - [Chứng thư công khai](./luma.cer) dùng từ Android 9 có SHA-256 `DA071C9531BB1169E7018FC067D57CDBE5039A2A40B53E2FA713FE21D207CE80`. Android 8 dùng chữ ký cũ để tương thích bản 0.6.
 - [Thông tin phiên bản](./update.json) · [Các phiên bản](https://github.com/taudomite/Luma-Keys/tags)
