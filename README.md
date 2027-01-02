@@ -1,13 +1,25 @@
-# Luma Keys 0.36 · Android
+# Luma Keys 0.38 · Android
 
 **[Tải Luma.apk](https://github.com/taudomite/Luma-Keys/raw/refs/heads/main/Luma.apk)** · Android 8.0 trở lên
 
 Cài đè nếu đã dùng bản trước. Không gỡ bản cũ khi Android báo lỗi chữ ký vì có thể mất dữ liệu. Mở Luma Keys và chọn **Kích hoạt** để bật bàn phím.
 
+## Điểm mới trong bản 0.38 · Sửa cách gõ dấu ở cuối từ
+
+- Gõ dấu mũ ở cuối từ giờ đúng với mọi từ kết thúc bằng âu, ây, êu, ôi: `maya` cho **mây**, `caua` cho **câu**, `toio` cho **tôi**, `nhieuef` cho **nhiều**.
+- Gõ `w` ở cuối đúng với ưu và ươu: `ruouwj` cho **rượu**, `luuw` cho **lưu**.
+- `hex` cho **hẽ**, `congo` cho **công**, `mono` cho **môn**. Sau các từ như *mã*, *đổi*, bàn phím vẫn giữ **hex**, **theme**. Cách viết gốc luôn có trên thanh gợi ý.
+
+## Điểm mới trong bản 0.37 · Sửa đèn phím
+
+- Đèn luôn nằm dưới phím, chỉ lộ ở khe và quanh mép. Sửa lỗi vệt sáng hình elip đè lên mặt phím ở bản 0.36.
+- Quầng sáng ôm đúng dáng từng mẫu phím: chữ nhật bo góc, bầu dục hay có tai. Phím trong suốt trên ảnh nền cũng không bị sáng lên mặt.
+- Thêm tùy chọn **Chữ trên phím phát sáng** trong **Hiệu ứng → Đèn phím**, mặc định tắt.
+
 ## Điểm mới trong bản 0.36 · Học đàn theo nhịp, đèn mượt và bộ phím vẽ lại
 
 - **Học đàn theo nhịp.** Nốt rơi xuống phím, vòng tròn khép vào chấm là lúc ấn, độ dài thanh là thời gian giữ. Có đếm 3-2-1, tiếng tích tắc, ba tốc độ, hai chế độ **Chờ tôi** và **Theo nhịp**, chấm điểm từng nốt.
-- **Đèn phím mượt hơn.** Mỗi phím có một quầng sáng tan dần, không còn vân. Khi tắt nền phím, đèn ôm theo hình ảnh. Chọn nhanh kiểu Aula F75 kèm tiếng gõ trầm êm được tổng hợp mô phỏng.
+- **Đèn phím mượt hơn.** Mỗi phím có một quầng sáng tan dần, không còn vân. Khi tắt nền phím, đèn ôm theo hình ảnh. Nút **Đề xuất** bật nhanh đèn cầu vồng và tiếng phím trầm êm.
 - **Vẽ lại 40 bề mặt phím** và làm mịn 16 mẫu trơn. Vẫn đổi được màu và gradient.
 - **20 bộ ảnh phím riêng biệt**, không icon nào trùng nhau. Phím cách và phím đổi ngôn ngữ được thiết kế lại. Chạm vào từng phím để thay riêng.
 - **Tách chủ thể bằng mô hình chạy trên máy**, giữ được lông và cánh hoa. Ảnh không gửi đi đâu.
@@ -178,6 +190,6 @@ Mở **Cách gõ → Kiểm tra cập nhật**. Nếu bật **Cập nhật tự 
 
 ## Kiểm tra bản tải
 
-- SHA-256 của APK là `D57F3923F0AF0D7850895047AB01917AFA54E3F0F6A657A680805B472D6B68A8`.
+- SHA-256 của APK là `106E7E0EC0FD4DAA5F479A5BB931FFE6361B867703F994D53324E2278BD787BD`.
 - [Chứng thư công khai](./luma.cer) dùng từ Android 9 có SHA-256 `DA071C9531BB1169E7018FC067D57CDBE5039A2A40B53E2FA713FE21D207CE80`. Android 8 dùng chữ ký cũ để tương thích bản 0.6.
 - [Thông tin phiên bản](./update.json) · [Các phiên bản](https://github.com/taudomite/Luma-Keys/tags)
